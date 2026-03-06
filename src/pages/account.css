@@ -1,0 +1,59 @@
+.account-container{
+  min-height:100vh;
+  background:linear-gradient(180deg,#ffffff,#c993ff);
+  padding:20px;
+  font-family:Arial;
+}
+
+.account-header{
+  color:rgb(0, 0, 0);
+  margin-bottom:20px;
+}
+
+.account-card{
+  background:white;
+  border-radius:20px;
+  padding:25px;
+}
+
+
+
+.profile-avatar{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  background:#9491d6;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:28px;
+  color:white;
+}
+
+.profile-info h2{
+  margin:0;
+}
+
+.profile-info p{
+  margin:3px 0;
+  color:#525252;
+}
+
+
+
+.profile-desc{
+  margin-top:20px;
+  color:#343434;
+  line-height:1.5;
+}
+
+.info-card{
+  margin-top:20px;
+  background:#ffffff;
+  padding:15px;
+  border-radius:12px;
+}
+
+.info-card p{
+  margin:8px 0;
+}
