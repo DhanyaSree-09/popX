@@ -1,16 +1,113 @@
-# React + Vite
+# PopX Frontend (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a **React-based frontend application** built using **Vite**. It implements a simple user authentication flow including **Signup, Signin, and Account Settings pages** with modern UI design.
 
-Currently, two official plugins are available:
+The application demonstrates **React routing, form validation, state management, and dynamic user data rendering**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+# Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* User **Signup page** with validation
+* User **Signin page**
+* **Account Settings dashboard**
+* Dynamic user data passed between pages using **React Router**
+* Success popup after registration
+* Responsive UI styled with **CSS**
+* Built with **React + Vite for fast development**
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Tech Stack
+
+* **React**
+* **Vite**
+* **React Router DOM**
+* **JavaScript (ES6+)**
+* **CSS**
+
+---
+
+# Project Structure
+
+```
+src
+ ├── pages
+ │   ├── signup.jsx
+ │   ├── signin.jsx
+ │   ├── account.jsx
+ │   ├── signup.css
+ │   ├── signin.css
+ │   └── account.css
+ │
+ ├── App.jsx
+ ├── App.css
+ └── main.jsx
+```
+
+---
+
+# Application Flow
+
+```
+Home Page
+   ↓
+Signup / Signin
+   ↓
+User Validation
+   ↓
+Success Popup
+   ↓
+Account Settings Page
+```
+
+User information is passed between pages using **React Router state**.
+
+---
+
+# Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/popx-frontend.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd popx-frontend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+The application will run on:
+
+```
+http://localhost:5173
+```
+
+---
+
+# Future Improvements
+
+* Backend authentication integration
+* Database connection for user storage
+* JWT-based login system
+* Improved UI animations and accessibility
+
+---
+
+# Author
+
+Developed as a **React frontend assignment project** demonstrating authentication flow and UI implementation.
